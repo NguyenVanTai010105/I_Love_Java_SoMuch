@@ -1,0 +1,70 @@
+# Kết quả biên dịch chung
+*.class # Bỏ qua tất cả các tệp .class
+*.jar   # Bỏ qua các tệp .jar
+*.war   # Bỏ qua các tệp .war
+*.ear   # Bỏ qua các tệp .ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Tệp log và các tệp tạm thời khác
+*.log
+hs_err_pid* # Tệp lỗi JVM
+tmp/
+.mtj.tmp/
+
+# Maven (công cụ build)
+target/ # Thư mục chứa kết quả build của Maven
+pom.xml.tag
+pom.xml.next
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (công cụ build)
+/build/ # Thư mục build của Gradle
+/bin/
+.gradle/ # Thư mục bộ nhớ cache của Gradle
+.gradletasknamecache
+!gradle-wrapper.jar # KHÔNG bỏ qua trình bao bọc Gradle (cần cho tính nhất quán)
+
+# Eclipse (IDE)
+.settings/
+.project
+.classpath
+.metadata/
+tmp/
+bin/ # Thư mục đầu ra mặc định của Eclipse
+
+# IntelliJ IDEA (IDE)
+.idea/ # Thư mục cài đặt dự án IntelliJ
+*.iml   # Tệp mô-đun IntelliJ
+*.ipr
+*.iws
+out/
+
+# NetBeans (IDE)
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# VS Code (IDE)
+.vscode/
+.code-workspace
+
+# Hệ điều hành (MacOS, Windows, Linux)
+.DS_Store # MacOS
+Thumbs.db # Windows
+ehthumbs.db # Windows
+
+# Các tệp cấu hình nhạy cảm (tuỳ chọn, nếu có)
+# application.properties # Bỏ qua nếu chứa thông tin nhạy cảm (VD: mật khẩu)
+# secret.key
